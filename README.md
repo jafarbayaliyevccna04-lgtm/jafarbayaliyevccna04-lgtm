@@ -64,3 +64,10 @@ Abyektləri yeyərək hərəkət edən avtomatik ilan animasiyası:
 
 ### 👁️ Profilə Baxış Sayı
 ![Ziyarətçi Sayı](https://komarev.com/ghpvc/?username=jafarbayaliyevccna04-lgtm&color=green&style=flat-square)
+
+### 🎵 Hazırda Nə Dinləyirəm?
+[![Spotify](https://novatorem-spotify-readme.vercel.app/api/run?theme=dark)](https://open.spotify.com)
+
+## ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Network+Administrator+💻;Cybersecurity+Enthusiast+🛡️;Python+Developer+🐍)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jafarbayaliyevccna04-lgtm&layout=compact&theme=dark)
